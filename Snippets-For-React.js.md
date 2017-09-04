@@ -84,3 +84,118 @@ class YouClass extends Component {
   }
 }
 ```
+
+## rip
+
+```
+  import PropTypes from 'prop-types'"
+```
+
+## rid
+
+```
+   import ReactDOM from 'react-dom
+```
+
+## rcdm
+
+```
+componentDidMount() {
+      
+}
+```
+
+## rcdu
+
+```
+componentDidUpdate(prevProps, prevState) {
+
+}
+```
+
+## rcwm
+
+```
+componentWillMount() {
+
+}
+```
+
+## rcwr
+
+```
+componentWillReceiveProps(nextProps) {
+
+}
+```
+
+## rcwu
+
+```
+componentWillUnmount() {
+ 
+}
+```
+
+## rcwud
+
+```
+componentWillUpdate(nextProps, nextState) {
+
+}
+```
+
+## rgdp
+
+```
+getDefaultProps() {
+   return {
+  }
+}
+```
+
+## rgis
+
+```
+getInitialState() {
+  return {
+  }
+}
+```
+
+## rcb
+
+```
+import React, { Component } from 'react'
+    class  extends Component {
+      render() {
+        return(
+       <div></div>
+     )
+   }
+ }
+ export default 
+```
+
+## rscu
+
+```
+shouldComponentUpdate(nextProps, nextState) {
+    
+}
+```
+
+## rrt
+
+```
+<Route path='' component={} />
+```
+
+## rrd
+
+```
+<Redirect from='' to='' />
+```
+
+
+
